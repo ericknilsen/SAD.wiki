@@ -58,7 +58,7 @@ PG_HBA_CONF="/etc/postgresql/9.3/main/pg_hba.conf"
 sudo chmod 777 $PG_HBA_CONF
 sudo sed -i "85s/.*/local all postgres trust/" $PG_HBA_CONF
 sudo echo "host all all all password" >> $PG_HBA_CONF
-sudo /etc/init.d/postgresql reload
+sudo /etc/init.d/postgresql restart
 
 # Configuração do projeto
 sudo apt-get install -y git
