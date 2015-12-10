@@ -65,6 +65,7 @@ sudo apt-get install -y git
 mkdir workspace
 cd workspace
 git clone https://github.com/ericknilsen/SAD.git
+mkdir /vagrant/workspace/SAD/SAD_EAR/EarContent
 
 psql -U postgres -c "CREATE DATABASE sad WITH OWNER postgres"
 pg_restore -i -h localhost -p 5432 -U postgres -d sad -v "/vagrant/workspace/SAD/dados/sad_bkp"
