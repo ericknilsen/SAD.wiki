@@ -4,9 +4,12 @@
 Esta seção fornece uma visão geral do documento inteiro. Ela inclui a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e a visão geral do Documento de Arquitetura de Software.
 
 ### 1.1 Finalidade
-Este documento tem como objetivo apresentar a arquitetura do Sistema de Avaliações Diárias - SAD. Por arquitetura, entende-se a estrutura ou o conjunto de estruturas do sistema, que compreendem: 
+Este documento tem como objetivo apresentar a arquitetura do Sistema de Avaliações Diárias - SAD. Por arquitetura, entende-se a estrutura ou o conjunto de estruturas do sistema, que compreendem:
+ 
 (i) elementos de software;
+
 (ii) propriedades externamente visíveis destes elementos; e 
+
 (iii) os relacionamentos entre os mesmos.
 
 A arquitetura do sistema é formada por diversos componentes que se relacionam globalmente sob diferentes perspectivas. Sendo assim, este documento desenvolve várias visões arquiteturais, as quais representam características e interesses diferentes de diversos stakeholders sobre um mesmo objeto, ou seja, sobre o software desenvolvido.
@@ -23,7 +26,9 @@ Esta subseção descreve o que o restante do Documento de Arquitetura de Softwar
 ## 2. Representação Arquitetural
 
 O SAD é composto por dois módulos:
+
 (i) Uma aplicação construída em Javascript, utilizando o padrão SPA e o framework AngularJS.
+
 (ii) Uma API REST escrita em Java
 
 A aplicação construída em Javascript será executada inteiramente no navegador do cliente que, por sua vez, fará uma série de acessos assíncronos à API REST com o objetivo de ler e manipular dados. O formato usado para a troca de dados é JSON.
