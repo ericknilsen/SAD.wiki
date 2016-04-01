@@ -23,7 +23,6 @@ Esta subseção descreve o que o restante do Documento de Arquitetura de Softwar
 ## 2. Representação Arquitetural
 
 O SAD é composto por dois módulos:
-
 (i) Uma aplicação construída em Javascript, utilizando o padrão SPA e o framework AngularJS.
 (ii) Uma API REST escrita em Java
 
