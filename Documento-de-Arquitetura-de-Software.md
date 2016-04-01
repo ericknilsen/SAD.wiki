@@ -54,6 +54,8 @@ A API REST foi desenvolvida na plataforma JEE 6 usando RESTEasy e JBoss EAP 6.4.
 
 Abaixo, um diagrama da solução.
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app01.png)
+
 ## 3. Metas e Restrições da Arquitetura 
 Esta seção descreve os requisitos e objetivos do software que têm algum impacto sobre a arquitetura; por exemplo, segurança, garantia, privacidade, uso de um produto desenvolvido internamente e pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.
 
