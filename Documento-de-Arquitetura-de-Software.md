@@ -15,7 +15,13 @@ Este documento tem como objetivo apresentar a arquitetura do Sistema de Avaliaç
 A arquitetura do sistema é formada por diversos componentes que se relacionam globalmente sob diferentes perspectivas. Sendo assim, este documento desenvolve várias visões arquiteturais, as quais representam características e interesses diferentes de diversos stakeholders sobre um mesmo objeto, ou seja, sobre o software desenvolvido.
 
 ### 1.2 Definições, Acrônimos e Abreviações
-[Esta subseção contém as definições de todos os termos, acrônimos e abreviações necessários para interpretar corretamente o Documento de Arquitetura de Software.  Essas informações podem ser fornecidas fazendo referências ao Glossário do projeto.]
+
+| **Termo**                | **Significado**                  |
+|--------------------------|----------------------------------|
+| JEE       | Java Enterprise Edition|
+| JBoss                    | Servidor de aplicações baseado na plataforma JEE mantido pela Red Hat |
+|REST| Padrão arquitetural usado em WebServices |
+|RESTEasy|Implementação da especificação JAX-RS usado pelo JBoss|
 
 ### 1.3 Referências
 Não se aplica.
