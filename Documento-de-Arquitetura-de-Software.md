@@ -1,7 +1,7 @@
 # Documento de Arquitetura de Software
 
 ## 1. Introdução 
-Esta seção fornece uma visão geral do documento inteiro. Ela inclui a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e a visão geral do Documento de Arquitetura de Software.
+Esta seção fornece uma visão geral do documento inteiro. Ela inclui a finalidade, as definições, os acrônimos, as abreviações, as referências e a visão geral do Documento de Arquitetura de Software.
 
 ### 1.1 Finalidade
 Este documento tem como objetivo apresentar a arquitetura do Sistema de Avaliações Diárias - SAD. Por arquitetura, entende-se a estrutura ou o conjunto de estruturas do sistema, que compreendem:
@@ -16,12 +16,23 @@ A arquitetura do sistema é formada por diversos componentes que se relacionam g
 
 ### 1.2 Definições, Acrônimos e Abreviações
 
+### Definições
+
 | **Termo**                | **Significado**                  |
 |--------------------------|----------------------------------|
-| JEE       | Java Enterprise Edition|
-| JBoss                    | Servidor de aplicações baseado na plataforma JEE mantido pela Red Hat |
-|REST| Padrão arquitetural usado em WebServices |
+|JBoss|Servidor de aplicações baseado na plataforma JEE mantido pela Red Hat |
+|REST|Padrão arquitetural usado em WebServices |
 |RESTEasy|Implementação da especificação JAX-RS usado pelo JBoss|
+|SPA|Padrão de aplicações que carregam apenas uma página e atualizam dinamicamente as informações exibidas à medida que o usuário interage com a aplicação|
+
+### Acrônimos
+
+| **Termo**                | **Significado**                  |
+|--------------------------|----------------------------------|
+|JEE| Java Enterprise Edition|
+|REST| Padrão arquitetural usado em WebServices |
+|SPA|Single Page Application|
+
 
 ### 1.3 Referências
 Não se aplica.
@@ -33,9 +44,9 @@ Esta subseção descreve o que o restante do Documento de Arquitetura de Softwar
 
 O SAD é composto por dois módulos:
 
-(i) Uma aplicação construída em Javascript, utilizando o padrão SPA e o framework AngularJS.
+(i) Uma aplicação construída em Javascript, utilizando o padrão SPA e o framework AngularJS;
 
-(ii) Uma API REST escrita em Java
+(ii) Uma API REST escrita em Java.
 
 A aplicação construída em Javascript será executada inteiramente no navegador do cliente que, por sua vez, fará uma série de acessos assíncronos à API REST com o objetivo de ler e manipular dados. O formato usado para a troca de dados é JSON.
 
