@@ -21,7 +21,7 @@ A arquitetura do sistema é formada por diversos componentes que se relacionam g
 | **Termo**                | **Significado**                  |
 |--------------------------|----------------------------------|
 |JBoss|Servidor de aplicações baseado na plataforma JEE mantido pela Red Hat |
-|REST|Padrão arquitetural usado em WebServices |
+|REST|Padrão arquitetural usado em serviços Web |
 |RESTEasy|Implementação da especificação JAX-RS usado pelo JBoss|
 |SPA|Padrão de aplicações que carregam apenas uma página e atualizam dinamicamente as informações exibidas à medida que o usuário interage com a aplicação|
 
@@ -29,8 +29,8 @@ A arquitetura do sistema é formada por diversos componentes que se relacionam g
 
 | **Termo**                | **Significado**                  |
 |--------------------------|----------------------------------|
-|JEE| Java Enterprise Edition|
-|REST| Padrão arquitetural usado em WebServices |
+|JEE|Java Enterprise Edition|
+|REST|Representational State Transfer|
 |SPA|Single Page Application|
 
 
