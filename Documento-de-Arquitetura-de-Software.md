@@ -50,7 +50,7 @@ O SAD é composto por quatro camadas:
 
 (iii) A camada de negócio, onde são construídos os objetos de negócio gerenciados pelo container EJB;
 
-(iv) A camada de dados, que realiza o mapeamento objeto-relacional utilizando JPA;
+(iv) A camada de dados, que realiza o mapeamento objeto-relacional no padrão JPA.
 
 A camada de visão é executada inteiramente no navegador do cliente que, por sua vez, faz uma série de acessos assíncronos à camada de serviços com o objetivo de ler e manipular dados. O formato usado para a troca de dados é JSON.
 
