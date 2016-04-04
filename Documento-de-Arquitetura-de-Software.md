@@ -71,7 +71,7 @@ Esta seção descreve os requisitos e objetivos do software que têm algum impac
 ## 4. Visão de Casos de Uso 
 Esta seção lista casos de uso ou cenários do modelo de casos de uso quando eles representam funcionalidade central e significativa do sistema final ou, quando têm uma grande cobertura arquitetural - eles experimentam muitos elementos arquiteturais ou quando enfatizam ou ilustram um ponto complexo e específico da arquitetura.
 
-![](https://github.com/ericknilsen/SAD/blob/master/doc/arquitetura.png)
+![](https://github.com/ericknilsen/SAD/blob/master/doc/uc.png)
 
 ### 4.1 Realizações de Casos de Uso
 Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.
