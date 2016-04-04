@@ -42,15 +42,23 @@ Esta subseção descreve o que o restante do Documento de Arquitetura de Softwar
 
 ## 2. Representação Arquitetural
 
-O SAD é composto por dois módulos:
+O SAD é composto por quatro camadas:
 
-(i) Uma aplicação construída em Javascript, utilizando o padrão SPA e o framework AngularJS;
+(i) A camada de visão, construída com HTML5 e Javascript, utilizando o padrão SPA e os frameworks AngularJS e Bootstrap;
 
-(ii) Uma API REST escrita em Java.
+(ii) A camada de serviços, onde é disponibilizada uma API REST escrita em Java;
 
-A aplicação construída em Javascript será executada inteiramente no navegador do cliente que, por sua vez, fará uma série de acessos assíncronos à API REST com o objetivo de ler e manipular dados. O formato usado para a troca de dados é JSON.
+(iii) A camada de negócio, onde são construídos os objetos de negócio gerenciados pelo container EJB;
+
+(iv) A camada de dados, que realiza o mapeamento objeto-relacional utilizando JPA;
+
+A camada de visão é executada inteiramente no navegador do cliente que, por sua vez, faz uma série de acessos assíncronos à camada de serviços com o objetivo de ler e manipular dados. O formato usado para a troca de dados é JSON.
 
 A API REST foi desenvolvida na plataforma JEE 6 usando RESTEasy e JBoss EAP 6.4.
+
+Os objetos de negócio são instanciados via injeção de dependência pelo container EJB 3.1.
+
+As entidades persistentes são construídas utilizando o padrão JPA 2 com a implementação Hibernate 3.2.1.
 
 Abaixo, um diagrama da solução.
 
