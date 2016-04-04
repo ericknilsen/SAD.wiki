@@ -31,6 +31,7 @@ A arquitetura do sistema é formada por diversos componentes que se relacionam g
 |--------------------------|----------------------------------|
 |JEE|Java Enterprise Edition|
 |REST|Representational State Transfer|
+|SAD|Sistema de Avaliações Diárias|
 |SPA|Single Page Application|
 
 
