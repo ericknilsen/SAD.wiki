@@ -1,7 +1,7 @@
 # Documento de Arquitetura de Software
 
 ## 1. Introdução 
-Esta seção fornece uma visão geral do documento inteiro. Ela inclui a finalidade, as definições, os acrônimos, as abreviações, as referências e a visão geral do Documento de Arquitetura de Software.
+O Documento de Arquitetura de Software é um artefato que permite comunicar aos stakeholders as decisões arquiteturais de um projeto de software. A presente seção introduz esse documento, descrevendo sua finalidade, as definições, acrônimos e abreviações utilizadas no projeto, as referências utilizadas e a visão geral da arquitetura do sistema.
 
 ### 1.1 Finalidade
 Este documento tem como objetivo apresentar a arquitetura do Sistema de Avaliações Diárias - SAD. Por arquitetura, entende-se a estrutura ou o conjunto de estruturas do sistema, que compreendem:
