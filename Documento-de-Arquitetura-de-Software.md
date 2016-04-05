@@ -76,11 +76,15 @@ Esta seção lista casos de uso ou cenários do modelo de casos de uso quando el
 ### 4.1 Realizações de Casos de Uso
 Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.
 
+![](https://github.com/ericknilsen/SAD/blob/master/doc/sequencia.png)
+
 ## 5. Visão Lógica 
 Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.
 
 ### 5.1 Visão Geral
 Esta subseção descreve toda a decomposição do modelo de design em termos de camadas e de hierarquia de pacotes.
+
+![](https://github.com/ericknilsen/SAD/blob/master/doc/pacote.png)
 
 ### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos. 
@@ -91,6 +95,12 @@ Não se aplica.
 
 ## 7. Visão de Implantação 
 Esta seção descreve uma ou mais configurações da rede física (hardware) na qual o software é implantado e executado. Ela é uma visão do Modelo de Implantação. No mínimo, para cada configuração, ela deve indicar os nós físicos (computadores, CPUs) que executam o software e suas interconexões (barramento, LAN, ponto a ponto, etc.) É incluído também um mapeamento dos processos da Visão de Processos nos nós físicos.
+
+Diagrama de Implantação:
+![](https://github.com/ericknilsen/SAD/blob/master/doc/implantacao.png)
+
+Diagrama de Rede:
+![](https://github.com/ericknilsen/SAD/blob/master/doc/rede.png)
 
 ## 8. Visão da Implementação 
 Esta seção descreve a estrutura geral do modelo de implementação, a divisão do software em camadas e os subsistemas no modelo de implementação e todos os componentes significativos do ponto de vista da arquitetura.
