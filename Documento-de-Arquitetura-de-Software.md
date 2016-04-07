@@ -94,7 +94,7 @@ Módulos do sistema:
 |--------------------------|----------------------------------|
 |SAD_WEB|Agrupa todos os pacotes e arquivos gerenciados pelo Container Web da plataforma JEE.|
 |SAD_EJB|Agrupa todos os pacotes e arquivos gerenciados pelo Container EJB da plataforma JEE.|
-|SAD_EAR|Representa o Enterprise ARchive que agrupa os módulos SAD_WEB e SAD_EJB, permitindo a implantação do sistema no servidor de aplicação.|
+|SAD_EAR|Representa o Enterprise ARchive que agrupa os módulos SAD_WEB e SAD_EJB, permitindo a implantação do sistema em um servidor de aplicação.|
 
 ### 5.1 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
