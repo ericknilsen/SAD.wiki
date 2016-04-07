@@ -84,9 +84,17 @@ A realização de uma avaliação por um aluno representa uma funcionalidade cen
 Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.
 
 ### 5.1 Visão Geral
-O diagrama a seguir ilustra toda a decomposição do modelo de design em termos de camadas e de hierarquia de pacotes.
+O diagrama a seguir ilustra toda a decomposição do modelo de design em termos de módulos e de hierarquia de pacotes.
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/pacote.png)
+
+
+| **Módulo**                | **Descrição**                  |
+|--------------------------|----------------------------------|
+|SAD_WEB|Agrupa todos os pacotes e arquivos gerenciados pelo Container Web da plataforma JEE|
+|SAD_EJB|Agrupa todos os pacotes e arquivos gerenciados pelo Container EJB da plataforma JEE|
+|SAD_EAR|Representa o Enterprise ARchive que agrupa os módulos SAD_WEB e SAD_EJB, permitindo a implantação do sistema no servidor de aplicação|
+
 
 ### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos. 
