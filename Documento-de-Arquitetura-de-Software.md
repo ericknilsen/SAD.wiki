@@ -70,7 +70,7 @@ Esta seção descreve os requisitos e objetivos do software que têm algum impac
 
 ## 4. Visão de Casos de Uso 
 
-O diagrama de casos de uso a seguir ilustra o relacionamento entre as principais funcionalidade e atores com impacto na arquitetura do sistema: 
+O diagrama de casos de uso a seguir ilustra o relacionamento entre as principais funcionalidades e atores com impacto na arquitetura do sistema: 
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/uc.png)
 
@@ -84,7 +84,7 @@ A realização de uma avaliação por um aluno representa uma funcionalidade cen
 Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.
 
 ### 5.1 Visão Geral
-Esta subseção descreve toda a decomposição do modelo de design em termos de camadas e de hierarquia de pacotes.
+O diagrama a seguir ilustra toda a decomposição do modelo de design em termos de camadas e de hierarquia de pacotes.
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/pacote.png)
 
