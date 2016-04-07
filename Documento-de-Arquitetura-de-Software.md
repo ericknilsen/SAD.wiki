@@ -100,8 +100,7 @@ Pacotes do sistema:
 
 | **Pacote**                | **Descrição**                  |  **Artefatos Significativos**  |
 |--------------------------|----------------------------------|---------------------------------|
-|WebContent|Agrupa todos os arquivos Html e Javascript, assim como as dependências dos frameworks AngularJS e 
-Bootstrap|_aplica_avaliacao.html_, _AvaliacaoController.js_|
+|WebContent|Agrupa todos os arquivos Html e Javascript, assim como as dependências dos frameworks AngularJS e Bootstrap|_aplica_avaliacao.html_, _AvaliacaoController.js_|
 |API REST|Agrupa todos os serviços REST disponibilizados pela aplicação|_AvaliacaoResource.java_, _QuestaoResource.java_|
 |Value Objects|Agrupa todos os objetos Java mapeados para os objetos JSON através da API do JAXB|_AvaliacaoVO.html_, _QuestaoVO.js_|
 
