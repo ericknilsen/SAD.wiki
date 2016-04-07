@@ -96,9 +96,9 @@ O diagrama a seguir ilustra toda a decomposição do modelo de design em termos 
 |SAD_EAR|Representa o Enterprise ARchive que agrupa os módulos SAD_WEB e SAD_EJB, permitindo a implantação do sistema no servidor de aplicação|
 
 
-### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
-Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos. 
-Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas das suas principais responsabilidades, operações e atributos.
+| **Módulo**                | **Descrição**                  |  **Artefatos Significativos**  |
+|--------------------------|----------------------------------|---------------------------------|
+|WebContent|Agrupa todos |_aplica_avaliacao.html_, _AvaliacaoController.js_|
 
 ## 6. Visão de Processos 
 Não se aplica.
