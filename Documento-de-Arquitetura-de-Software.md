@@ -69,12 +69,14 @@ Abaixo, um diagrama da solução.
 Esta seção descreve os requisitos e objetivos do software que têm algum impacto sobre a arquitetura; por exemplo, segurança, garantia, privacidade, uso de um produto desenvolvido internamente e pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.
 
 ## 4. Visão de Casos de Uso 
-Esta seção lista casos de uso ou cenários do modelo de casos de uso quando eles representam funcionalidade central e significativa do sistema final ou, quando têm uma grande cobertura arquitetural - eles experimentam muitos elementos arquiteturais ou quando enfatizam ou ilustram um ponto complexo e específico da arquitetura.
+
+O diagrama de casos de uso a seguir ilustra o relacionamento entre as principais funcionalidade e atores com impacto na arquitetura do sistema: 
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/uc.png)
 
 ### 4.1 Realizações de Casos de Uso
-Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.
+
+A realização de uma avaliação por um aluno representa uma funcionalidade central e significativa do sistema, já que vários objetos são acionados de forma direta (como aluno, avaliação e questão) e indireta (como assunto e turma). A figura abaixo mostra o diagrama de sequência que representa o cenário de realização de uma avaliação por um aluno:
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/sequencia.png)
 
