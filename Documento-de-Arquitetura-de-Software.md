@@ -92,9 +92,9 @@ Módulos do sistema:
 
 | **Módulo**                | **Descrição**                  |
 |--------------------------|----------------------------------|
-|SAD_WEB|Agrupa todos os pacotes e arquivos gerenciados pelo Container Web da plataforma JEE|
-|SAD_EJB|Agrupa todos os pacotes e arquivos gerenciados pelo Container EJB da plataforma JEE|
-|SAD_EAR|Representa o Enterprise ARchive que agrupa os módulos SAD_WEB e SAD_EJB, permitindo a implantação do sistema no servidor de aplicação|
+|SAD_WEB|Agrupa todos os pacotes e arquivos gerenciados pelo Container Web da plataforma JEE.|
+|SAD_EJB|Agrupa todos os pacotes e arquivos gerenciados pelo Container EJB da plataforma JEE.|
+|SAD_EAR|Representa o Enterprise ARchive que agrupa os módulos SAD_WEB e SAD_EJB, permitindo a implantação do sistema no servidor de aplicação.|
 
 Pacotes do sistema:
 
@@ -102,7 +102,7 @@ Pacotes do sistema:
 |--------------------------|----------------------------------|---------------------------------|
 |WebContent|Agrupa todos os arquivos Html e Javascript, assim como as dependências dos frameworks AngularJS e Bootstrap|_aplica_avaliacao.html_, _AvaliacaoController.js_|
 |API REST|Agrupa todos os serviços REST disponibilizados pela aplicação|_AvaliacaoResource.java_, _QuestaoResource.java_|
-|Value Objects|Agrupa todos os objetos Java mapeados para os objetos JSON através da API do JAXB|_AvaliacaoVO.html_, _QuestaoVO.js_|
+|Value Objects|Agrupa todos os objetos Java mapeados para os objetos JSON através da API do JAXB|_AvaliacaoVO.java, _QuestaoVO.java_|
 
 ## 6. Visão de Processos 
 Não se aplica.
