@@ -108,8 +108,18 @@ Esta seção descreve a estrutura geral do modelo de implementação, a divisão
 ### 8.1 Visão Geral
 Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas. 
 
+![](https://github.com/ericknilsen/SAD/blob/master/doc/componentes.png)
+
 ### 8.2 Camadas
 Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.
+
+![](https://github.com/ericknilsen/SAD/blob/master/doc/visao.png)
+
+![](https://github.com/ericknilsen/SAD/blob/master/doc/servico.png)
+
+![](https://github.com/ericknilsen/SAD/blob/master/doc/negocio.png)
+
+![](https://github.com/ericknilsen/SAD/blob/master/doc/dados.png)
 
 ## 9. Visão de Dados (opcional)
 Uma descrição da perspectiva de armazenamento de dados persistentes do sistema. Esta seção será opcional se os dados persistentes forem poucos ou inexistentes ou se a conversão entre o Modelo de Design e o Modelo de Dados for trivial.
