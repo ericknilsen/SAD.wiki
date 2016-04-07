@@ -107,6 +107,8 @@ Pacotes do sistema:
 |Value Objects|Agrupa todos os objetos Java mapeados para os objetos JSON através da API do JAXB.|_AvaliacaoVO.java_, _QuestaoVO.java_|
 |BeanService|Agrupa todas as interfaces dos Session Beans remotos da aplicação.|_AvaliacaoBeanRemote.java_, _QuestaoBeanRemote.java_|
 |BeanServiceImpl|Agrupa todas as implementações das interfaces dos Session Beans remotos da aplicação.|_AvaliacaoBean.java_, _QuestaoBean.java_|
+|Entity|Agrupa todas as entidades persistentes da aplicação no padrão JPA 2.|_Avaliacao.java_, _Questao.java_|
+|Dao|Agrupa todas as classes utilizadas para acesso a dados da aplicação.|_AvaliacaoDAO.java_, _QuestaoDAO.java_|
 
 ## 6. Visão de Processos 
 Não se aplica.
