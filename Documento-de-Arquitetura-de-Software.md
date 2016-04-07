@@ -105,6 +105,9 @@ Pacotes do sistema:
 |WebContent|Agrupa todos os arquivos Html e Javascript, assim como as dependências dos frameworks AngularJS e Bootstrap.|_aplica_avaliacao.html_, _AvaliacaoController.js_|
 |API REST|Agrupa todos os serviços REST disponibilizados pela aplicação.|_AvaliacaoResource.java_, _QuestaoResource.java_|
 |Value Objects|Agrupa todos os objetos Java mapeados para os objetos JSON através da API do JAXB.|_AvaliacaoVO.java_, _QuestaoVO.java_|
+|BeanService|Agrupa todas as interfaces dos Session Beans remotos da aplicação.|_AvaliacaoBeanRemote.java_, 
+_QuestaoBeanRemote.java_|
+|BeanServiceImpl|Agrupa todas as implementações das interfaces dos Session Beans remotos da aplicação.|_AvaliacaoBean.java_, _QuestaoBean.java_|
 
 ## 6. Visão de Processos 
 Não se aplica.
