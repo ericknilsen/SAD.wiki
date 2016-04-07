@@ -59,7 +59,7 @@ A API REST foi desenvolvida na plataforma JEE 6 usando RESTEasy e JBoss EAP 6.4.
 
 Os objetos de negócio são instanciados via injeção de dependência pelo container EJB 3.1.
 
-As entidades persistentes são construídas utilizando o padrão JPA 2 com a implementação em Hibernate 3.2.1.
+As entidades persistentes são construídas utilizando o padrão JPA 2 com a implementação em Hibernate 3.2.1 e mapeadas para tabelas de um banco de dados no SGBD PostgreSQL 9.3.
 
 Abaixo, um diagrama da solução.
 
