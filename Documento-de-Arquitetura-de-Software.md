@@ -123,6 +123,7 @@ A figura abaixo mostra o Diagrama de Implantação da solução, onde o host do 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/implantacao.png)
 
 O Diagrama de Rede ilustra a infraestrutura de comunicação na qual o sistema é executado. Cada host da rede recebe um endereço ip dinâmico fornecido por um servidor DHCP institucional, a partir dos quais as estações de trabalho e dispositivos móveis conectados podem realizar requisições ao servidor de aplicação.
+
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/rede.png)
 
 ## 8. Visão da Implementação 
