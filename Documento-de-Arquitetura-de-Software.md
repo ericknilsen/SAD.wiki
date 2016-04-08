@@ -90,7 +90,7 @@ O diagrama a seguir ilustra toda a decomposição do modelo de design em termos 
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/pacote.png)
 
-Módulos do sistema:
+Os módulos do sistema são descritos na tabela abaixo:
 
 | **Módulo**                | **Descrição**                  |
 |--------------------------|----------------------------------|
@@ -100,9 +100,9 @@ Módulos do sistema:
 
 ### 5.1 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-Pacotes do sistema:
+A seguir cada pacote do sistema é descrido e exemplos de artefatos que os compõem são fornecidos:
 
-| **Pacote**                | **Descrição**                  |  **Artefatos Significativos**  |
+| **Pacote**                | **Descrição**                  |  **Exemplos de Artefatos**  |
 |--------------------------|----------------------------------|---------------------------------|
 |WebContent|Agrupa todos os arquivos Html e Javascript, assim como as dependências dos frameworks AngularJS e Bootstrap.|_aplica_avaliacao.html_, _AvaliacaoController.js_|
 |API REST|Agrupa todos os serviços REST disponibilizados pela aplicação.|_AvaliacaoResource.java_, _QuestaoResource.java_|
@@ -118,11 +118,13 @@ Não se aplica, pois não existe processamento paralelo simulado no nível da ap
 ## 7. Visão de Implantação 
 Esta seção descreve a configuração da rede física (hardware) na qual o SAD é implantado e executado. 
 
+### 7.1 Diagrama de Implantação
 A figura abaixo mostra o Diagrama de Implantação da solução, onde o host do cliente acessa o servidor Web na porta 8080 através de um navegador Web, e o servidor de banco de dados é acessado na porta 5432.
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/implantacao.png)
 
-O Diagrama de Rede ilustra a infraestrutura de comunicação na qual o sistema é executado. Cada host da rede recebe um endereço ip dinâmico fornecido por um servidor DHCP institucional. Dessa maneira, as estações de trabalho e dispositivos móveis conectados à rede podem realizam requisições ao servidor de aplicação.
+### 7.2 Diagrama de Rede
+O Diagrama de Rede a seguir ilustra a infraestrutura de comunicação na qual o sistema é executado. Cada host da rede recebe um endereço ip dinâmico fornecido por um servidor DHCP institucional. Dessa maneira, as estações de trabalho e dispositivos móveis conectados à rede podem realizam requisições ao servidor de aplicação.
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/rede.png)
 
