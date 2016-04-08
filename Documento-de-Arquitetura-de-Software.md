@@ -66,6 +66,9 @@ Abaixo, um diagrama da solução.
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/arquitetura.png)
 
 ## 3. Metas e Restrições da Arquitetura 
+A escolha do padrão SPA permite trazer todo o processamento da camada visão para o cliente, o que minimiza a quantidade de requisições ao servidor e o tráfego de rede, tornando mais rápida e fluida a interação do usuário com a aplicação. 
+Embora o SAD tenha sido desenvolvido inicialmente para gerenciar avaliações das turmas de um único professor, sua arquitetura foi projetada para permitir a inclusão de novas funcionalidades ao sistema, como o gerenciamento de avaliações das turmas de todos os professores em uma ou mais instituições de ensino. Dessa maneira, a criação de uma API REST tem o objetivo de facilitar a evolução do sistema, permitindo a inclusão de novas funcionalidades de forma transparente à camada de visão.
+
 Esta seção descreve os requisitos e objetivos do software que têm algum impacto sobre a arquitetura; por exemplo, segurança, garantia, privacidade, uso de um produto desenvolvido internamente e pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.
 
 ## 4. Visão de Casos de Uso 
