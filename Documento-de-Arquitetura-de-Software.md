@@ -118,11 +118,11 @@ Não se aplica, pois não existe processamento paralelo simulado no nível da ap
 ## 7. Visão de Implantação 
 Esta seção descreve a configuração da rede física (hardware) na qual o SAD é implantado e executado. 
 
-A figura abaixo mostra o Diagrama de Implantação da solução, onde o host do cliente acessa o servidor Web na porta 8080 através de um navegador Web e o servidor de banco de dados é acessado na porta 5432.
+A figura abaixo mostra o Diagrama de Implantação da solução, onde o host do cliente acessa o servidor Web na porta 8080 através de um navegador Web, e o servidor de banco de dados é acessado na porta 5432.
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/implantacao.png)
 
-Diagrama de Rede:
+O Diagrama de Rede ilustra a infraestrutura de comunicação na qual o sistema é executado. Cada host da rede recebe um endereço ip dinâmico fornecido por um servidor DHCP institucional, a partir dos quais as estações de trabalho e dispositivos móveis conectados podem realizar requisições ao servidor de aplicação.
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/rede.png)
 
 ## 8. Visão da Implementação 
