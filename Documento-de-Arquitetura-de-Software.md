@@ -119,6 +119,7 @@ Não se aplica, pois não existe processamento paralelo simulado no nível da ap
 Esta seção descreve a configuração da rede física (hardware) na qual o SAD é implantado e executado. 
 
 A figura abaixo mostra o Diagrama de Implantação da solução, onde o host do cliente acessa o servidor Web na porta 8080 através de um navegador Web e o servidor de banco de dados é acessado na porta 5432.
+
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/implantacao.png)
 
 Diagrama de Rede:
