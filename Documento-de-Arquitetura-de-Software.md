@@ -113,7 +113,7 @@ Pacotes do sistema:
 |Dao|Agrupa todas as classes utilizadas para acesso a dados da aplicação.|_AvaliacaoDAO.java_, _QuestaoDAO.java_|
 
 ## 6. Visão de Processos 
-Não se aplica, pois não existe processamento paralelo simulado no nível da infra-estrutura do aplicativo.
+Não se aplica, pois não existe processamento paralelo simulado no nível da aplicação.
 
 ## 7. Visão de Implantação 
 Esta seção descreve uma ou mais configurações da rede física (hardware) na qual o software é implantado e executado. Ela é uma visão do Modelo de Implantação. No mínimo, para cada configuração, ela deve indicar os nós físicos (computadores, CPUs) que executam o software e suas interconexões (barramento, LAN, ponto a ponto, etc.) É incluído também um mapeamento dos processos da Visão de Processos nos nós físicos.
