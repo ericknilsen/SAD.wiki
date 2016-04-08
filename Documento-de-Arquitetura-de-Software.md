@@ -116,9 +116,9 @@ Pacotes do sistema:
 Não se aplica, pois não existe processamento paralelo simulado no nível da aplicação.
 
 ## 7. Visão de Implantação 
-Esta seção descreve uma ou mais configurações da rede física (hardware) na qual o software é implantado e executado. Ela é uma visão do Modelo de Implantação. No mínimo, para cada configuração, ela deve indicar os nós físicos (computadores, CPUs) que executam o software e suas interconexões (barramento, LAN, ponto a ponto, etc.) É incluído também um mapeamento dos processos da Visão de Processos nos nós físicos.
+Esta seção descreve a configuração da rede física (hardware) na qual o SAD é implantado e executado. 
 
-Diagrama de Implantação:
+A figura abaixo mostra o Diagrama de Implantação da solução, onde o host do cliente acessa o servidor Web na porta 8080 através de um navegador Web e o servidor de banco de dados é acessado na porta 5432.
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/implantacao.png)
 
 Diagrama de Rede:
