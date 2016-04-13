@@ -132,7 +132,7 @@ O Diagrama de Rede a seguir ilustra a infraestrutura de comunicação na qual o 
 Esta seção descreve a estrutura geral do modelo de implementação, a divisão do software em camadas e os subsistemas no modelo de implementação e todos os componentes significativos do ponto de vista da arquitetura.
 
 ### 8.1 Visão Geral
-Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas. 
+As camadas de visão, serviço, negócio e dados, que compõem o SAD, bem como as interfaces que permitem a comunicação entre elas, são mostradas no diagrama de componentes abaixo:
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/componentes.png)
 
