@@ -137,13 +137,21 @@ As camadas de visão, serviço, negócio e dados, que compõem o SAD, bem como a
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/componentes.png)
 
 ### 8.2 Camadas
-Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.
+A seguir são descritas em detalhes cada camada do SAD, seus subsistemas e a natureza dos artefatos que os compõem.
+
+### 8.2.1 Camadas de Visão
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/visao.png)
 
+### 8.2.2 Camadas de Serviço
+
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/servico.png)
 
+### 8.2.3 Camadas de Negócio
+
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/negocio.png)
+
+### 8.2.4 Camadas de Dados
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/dados.png)
 
