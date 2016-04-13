@@ -145,6 +145,7 @@ A camada de visão é responsável por exibir as funcionalidades do sistema, cap
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/visao.png)
 
 ### 8.2.2 Camadas de Serviço
+A camada de serviço provê uma interface de acesso à API de serviços REST providos pela aplicação. Ela é composta por Session Beans, onde são implementados os serviços utilizando o RESTEasy, e Java Beans, onde são mapeados, através do JAXB, os dados dos objetos JSON recebidos da camada de visão. 
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/servico.png)
 
