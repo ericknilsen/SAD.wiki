@@ -39,7 +39,7 @@ A arquitetura do sistema é formada por diversos componentes que se relacionam g
 Não se aplica.
 
 ### 1.4 Visão Geral
-Esta subseção descreve o que o restante do Documento de Arquitetura de Software contém e explica como o documento está organizado.
+O restante do documento está organizado como segue. A Seção 2 descreve a representação global da arquitetura da aplicação. A Seção 3 apresenta as principais metas e restrições arquiteturais. As Seções de 4 a 9 apresentam as diferentes visões arquiteturais, sejam elas: visão de caso de uso, visão lógica, visão de processos, visão de implantação, visão de implementação e visão de dados, respectivamente.
 
 ## 2. Representação Arquitetural
 
@@ -162,9 +162,3 @@ A camada de dados contém os Session Beans responsáveis por gerenciar a persist
 
 ## 9. Visão de Dados (opcional)
 Uma descrição da perspectiva de armazenamento de dados persistentes do sistema. Esta seção será opcional se os dados persistentes forem poucos ou inexistentes ou se a conversão entre o Modelo de Design e o Modelo de Dados for trivial.
-
-## 10. Tamanho e Desempenho 
-Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.
-
-## 11. Qualidade 
-Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características possuírem significado especial, como implicações de segurança, garantia ou privacidade, elas deverão ser delineadas claramente.
