@@ -53,7 +53,7 @@ O SAD é composto por quatro camadas:
 
 (iv) A camada de dados, que realiza o mapeamento objeto-relacional no padrão JPA.
 
-A camada de visão é executada inteiramente no navegador do cliente que, por sua vez, faz uma série de acessos assíncronos à camada de serviços com o objetivo de ler e manipular dados. O formato usado para a troca de dados é JSON.
+A camada de visão é executada inteiramente no navegador do cliente que, por sua vez, faz uma série de acessos assíncronos à camada de serviços com o objetivo de ler e manipular dados. O formato usado para a troca de dados é o JSON.
 
 A API REST foi desenvolvida na plataforma JEE 6 usando RESTEasy e JBoss EAP 6.4.
 
