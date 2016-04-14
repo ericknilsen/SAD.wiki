@@ -137,7 +137,7 @@ As camadas de visão, serviço, negócio e dados, que compõem o SAD, bem como a
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/componentes.png)
 
 ### 8.2 Camadas
-A seguir são descritas em detalhes as camada do SAD, seus subsistemas e a natureza dos artefatos que os compõem.
+A seguir são descritas em detalhes as camada do SAD, seus subsistemas e a natureza dos artefatos que os compõem. Cada camada possui responsabilidades e componentes bem definidos, comunicando-se com camadas adjacentes através de objetos padronizados.
 
 ### 8.2.1 Camadas de Visão
 A camada de visão é responsável por exibir as funcionalidades do sistema, capturar os eventos do usuário e realizar solicitações à camada de serviços. Os artefatos que compõe essa camada são arquivos HTML e Javascript, além das bibliotecas do AngularJS e Bootstrap. As páginas HTML são estendidas através das diretivas do AngularJS e componentes do Bootstrap. As solicitações a serviços são realizadas dentro dos arquivos Javascript que têm o papel de controladores em cada funcionalidade, utilizando o formato JSON como padrão de comunicação.
