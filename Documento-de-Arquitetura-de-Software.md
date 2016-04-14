@@ -151,6 +151,7 @@ O acionamento de objetos de negócio é realizado através de um Entity Bean, pa
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/servico.png)
 
 ### 8.2.3 Camadas de Negócio
+A camada de negócio encapsula todas as regras de negócio da aplicação, como os cálculos de rendimento individual de um aluno e do rendimento médio de uma turma. Essa camada é formada por Session Beans, que manipulam Entity Beans recebidos da camada de serviço e enviados à camada de dados.  
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/negocio.png)
 
