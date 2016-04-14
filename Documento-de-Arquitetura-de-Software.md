@@ -76,6 +76,8 @@ O diagrama de casos de uso a seguir ilustra o relacionamento entre as principais
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/uc.png)
 
+O SAD possui dois perfis de usuários: aluno e professor. Ao aluno são fornecidas as funcionalidades realizar uma avaliação, visualizar uma avaliação realizada e visualizar seu desempenho e compará-lo ao rendimento médio da turma. Ao professor cabe manter (CRUD) avaliação, turma, assunto, aluno e questão.
+
 ### 4.1 Realizações de Casos de Uso
 
 A realização de uma avaliação por um aluno representa uma funcionalidade central e significativa do sistema, já que vários objetos são acionados de forma direta (como aluno, avaliação e questão) e indireta (como assunto e turma). A figura abaixo mostra o diagrama de sequência que representa o cenário de realização de uma avaliação por um aluno:
