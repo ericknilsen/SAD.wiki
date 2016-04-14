@@ -156,6 +156,7 @@ A camada de negócio encapsula todas as regras de negócio da aplicação, como 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/negocio.png)
 
 ### 8.2.4 Camadas de Dados
+A camada de dados contém os Session Beans responsáveis por gerenciar a persistência dos Entity Beans recebidos da camada de negócio, utilizando a API do Hibernate para a realização do mapeamento objeto-relacional.
 
 ![](https://github.com/ericknilsen/SAD/blob/master/doc/dados.png)
 
